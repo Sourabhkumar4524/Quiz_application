@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Quiz Application</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin-top: 50px;
+        }
+
+        .message {
+            display: none;
+            font-size: 20px;
+            font-weight: bold;
+            margin-top: 20px;
+        }
+
+        #correct:checked ~ .correct-msg {
+            display: block;
+            color: green;
+        }
+
+        #wrong1:checked ~ .wrong-msg,
+        #wrong2:checked ~ .wrong-msg,
+        #wrong3:checked ~ .wrong-msg {
+            display: block;
+            color: red;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Quiz Application</h2>
+
+    <p><b>Which language is used to create web page structure?</b></p>
+
+    <input type="radio" id="wrong1" name="quiz">
+    <label for="wrong1">Python</label><br><br>
+
+    <input type="radio" id="correct" name="quiz">
+    <label for="correct">HTML</label><br><br>
+
+    <input type="radio" id="wrong2" name="quiz">
+    <label for="wrong2">Java</label><br><br>
+
+    <input type="radio" id="wrong3" name="quiz">
+    <label for="wrong3">C++</label><br><br>
+
+    <div class="message correct-msg">✅ Correct Answer!</div>
+    <div class="message wrong-msg">❌ Incorrect Answer!</div>
+
+</body>
+</html>
